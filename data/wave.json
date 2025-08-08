@@ -1,0 +1,62 @@
+{
+    "wave 1": {
+        "balloons": [[9, 1], [1, 2]],
+        "shop_period": 5,
+		"time": 1,
+		"speed": 50
+    },
+    "wave 2": {
+		"balloons": [[22, 1], [3, 2]],
+		"shop_period": 10,
+		"time": 1,
+		"speed": 50
+    },
+    "wave 3": {
+        "balloons": [[10, 2]],
+		"shop_period": 10,
+		"time": 1,
+		"speed": 50
+    },
+	"wave 4": {
+        "balloons": [[4, 1], [10, 2], [1, 3]],
+		"shop_period": 10,
+		"time": 1,
+		"speed": 50
+    },
+    "wave 5": {
+        "balloons": [[2, 1], [12, 2], [3, 3]],
+		"shop_period": 10,
+		"time": 1,
+		"speed": 50
+    },
+    "wave 6": {
+        "balloons": [[9, 2], [10, 3], [1, 4]],
+		"shop_period": 10,
+		"time": 1,
+		"speed": 50
+    },
+    "wave 7": {
+        "balloons": [[2, 2], [12, 3], [3, 4]],
+		"shop_period": 10,
+		"time": 1,
+		"speed": 50
+    },
+    "wave 8": {
+        "balloons": [[1, 2], [4, 3], [9, 4], [1, 5]],
+		"shop_period": 10,
+		"time": 1,
+		"speed": 50
+    },
+    "wave 9": {
+        "balloons": [[2, 3], [12, 4], [3, 5]],
+		"shop_period": 10,
+		"time": 1,
+		"speed": 50
+    },
+    "wave 10": {
+        "balloons": [[1, 1]],
+		"shop_period": 10,
+		"time": 1,
+		"speed": 50
+    }
+}
